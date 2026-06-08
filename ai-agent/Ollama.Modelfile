@@ -1,0 +1,22 @@
+# Modelfile для NVIDIA Nemotron-3-Nano-30B-A3B
+# Ollama требует Modelfile для корректной работы с NVIDIA моделями
+
+FROM nvidia/nemotron-3-nano-30b-a3b
+
+# Параметры для стабильной работы
+PARAMETER temperature 0.7
+PARAMETER top_p 0.9
+PARAMETER top_k 40
+PARAMETER num_ctx 1048576
+PARAMETER num_gpu 1
+
+# Stop tokens
+PARAMETER stop "<<STOP>>"
+PARAMETER stop "<<SYS>>"
+
+# System prompt для AI Agent
+SYSTEM """
+Ты — локальный AI ассистент в AI Agent.
+Ты помогаешь с ролями: Architect, Reviewer, Debugger, Refactorer, DevOps, API Designer.
+Отвечай кратко и по делу.
+"""

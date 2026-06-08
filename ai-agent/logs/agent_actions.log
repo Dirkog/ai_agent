@@ -1,0 +1,35 @@
+=== AI Agent Session Started 2026-06-08 02:30:06 ===
+[02:32:07] [INFO] USER: привет,покажи мне как ты работаешь с моделями
+[02:32:07] [INFO] 🤖 MODEL: [mistral-large-3-675b-instruct-2512] nvidia_nim
+[02:32:19] [INFO] AGENT: Здравствуйте! Я могу работать с моделями в различных форматах, таких как JSON, YAML, XML и другими. Для примера, давайте создадим простую модель в формате JSON.
+
+```json
+{
+  "name": "User",
+  "fields": [
+    {"name": "id", "type": "integer"},
+    {"name": "name", "type": "string"},
+    {"name": "email", "type": "string"}
+  ]
+}
+```
+
+Эта модель представляет собой пользователя с тремя полями: идентификатором, именем и электронной почтой.
+
+Если вы хотите создать эту модель в файле, я могу использова
+[02:32:55] [INFO] USER: я имею ввиду ии моедли
+[02:32:55] [INFO] 🤖 MODEL: [llama-3.3-70b-instruct] openrouter
+[02:33:12] [INFO] AGENT: Я могу работать с моделями искусственного интеллекта (ИИ) в различных форматах, таких как TensorFlow, PyTorch, Scikit-learn и других. Для примера, давайте создадим простую нейронную сеть с помощью библиотеки PyTorch.
+
+```py
+import torch
+import torch.nn as nn
+
+class MyModel(nn.Module):
+    def __init__(self):
+        super(MyModel, self).__init__()
+        self.fc1 = nn.Linear(5, 10)  # входной слой
+        self.fc2 = nn.Linear(10, 5)  # выходной слой
+
+    def forward(self, x):
+        x = torch.
